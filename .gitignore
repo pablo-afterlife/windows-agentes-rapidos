@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+hindsight/modelo/
+hindsight/cache/
+medicao/resultados.json
+*.bak*
+.env
